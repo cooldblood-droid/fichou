@@ -82,40 +82,17 @@ h1>em{color:#f95814;font-style:normal;transform:skewX(-9deg);transform-origin:bo
 .availability{margin:17px 0 0 5px;color:#555e71;gap:10px;font-size:13px;letter-spacing:.006em;font-weight:570}
 .availability span{display:block;height:7px;width:7px;border-radius:100%;background:#248453;box-shadow:0 0 0 4px #24845314}
 .availability i{display:inline-block;width:3px;height:3px;border-radius:100%;background:#737988}
-/* As molduras ficam por fora dos PNGs. A interface vem inteira das capturas do Android. */
-.hero-inner{position:relative}
-.cover{position:absolute;inset:0 -3% 0 auto;width:54%;isolation:isolate;pointer-events:none;container-type:inline-size}
-.sun{position:absolute;top:52%;left:4%;width:94%;aspect-ratio:1;translate:0 -47%;border-radius:50%;background:var(--orange);overflow:hidden}
+/* Capa com a modelo e a captura original do treino no Android. */
+.cover{position:absolute;container-type:inline-size;bottom:0;right:0;height:100%;width:min(56vw,870px);isolation:isolate;pointer-events:none}
+.athlete{position:absolute;right:-8%;bottom:0;width:67.8%;max-width:none;height:auto;aspect-ratio:1192/1320;pointer-events:none;filter:contrast(1.07) url(#ink-photo)}
+.sun{position:absolute;border-radius:50%;width:84%;aspect-ratio:1;left:16.5%;bottom:-6%;overflow:hidden;background:var(--orange);transform:rotate(-6deg)}
 .sun:after,.dots{content:"";position:absolute;inset:0;background:radial-gradient(#a82c0b 1.1px,transparent 1.4px) 0 0 / 5px 5px;mask-image:linear-gradient(50deg,#0002 30%,transparent 65%,#0007);mix-blend-mode:multiply}
-.dots{inset:auto auto -7% -4%;width:38%;aspect-ratio:1;background:radial-gradient(#0b183c 1.05px,transparent 1.4px) 0 0 / 6px 6px;mask-image:radial-gradient(ellipse,#000a 22%,#0000 71%);transform:rotate(-10deg)}
-.action-lines{position:absolute;width:10.8%;left:-4%;top:6%;color:var(--orange)}
-.swash{position:absolute;left:-14%;top:41%;width:16%;color:var(--ink)}
-.app-shot{pointer-events:auto;position:absolute;display:block;top:49%;left:6%;width:41%;translate:0 -50%;transform:rotate(-6deg);background:#0b0c10;border:1.05cqw solid #101115;border-radius:5.5cqw;box-shadow:0 0 0 1px #67686a,0 0 0 2px #202127,0 2.8cqw 4.5cqw -1.1cqw #0b12274f,0 .5cqw 1.15cqw #050a1c38;transition:transform .26s ease;cursor:zoom-in}
-.app-shot img{width:100%;border-radius:4.5cqw}
-.app-shot.history{left:56.5%;width:37%;top:53%;transform:rotate(6deg)}
-.app-shot:focus-visible{outline:4px solid var(--ink);outline-offset:8px}
-@media(hover:hover){
-  .app-shot:hover{transform:rotate(-3deg) translateY(-1.6%)}
-  .app-shot.history:hover{transform:rotate(3deg) translateY(-1.6%)}
-}
-@media(max-width:1200px) and (min-width:861px){
-  .cover{right:-4%;width:54%}
-  .action-lines{top:11%;left:-2%}
-}
-@media(max-width:860px) and (min-width:681px){
-  .cover{right:-6%;width:58%}
-  .action-lines{top:13%;left:0}
-  .swash{display:none}
-}
-@media(max-width:680px){
-  .hero .hero-inner{padding-bottom:min(104vw,532px)}
-  .cover{inset:auto auto 0 50%;width:min(94vw,510px);height:min(97vw,510px);translate:-50% 0}
-  .sun{top:54%;width:94%;left:3%}
-  .action-lines{width:9.2%;left:2%;top:-2.3%}
-  .swash{display:none}
-  .app-shot{width:40.5%;left:6.25%;top:48%}
-  .app-shot.history{left:56.9%;width:36.8%;top:53%}
-}
+.dots{inset:auto auto -4% 3%;width:27%;aspect-ratio:1;background:radial-gradient(#0b183c 1.05px,transparent 1.4px) 0 0 / 6px 6px;mask-image:radial-gradient(ellipse,#000a 22%,#0000 71%);transform:rotate(-10deg)}
+.action-lines{position:absolute;width:8.4%;left:-3%;top:7.8%;color:var(--orange)}
+.swash{position:absolute;left:-10.8%;top:43%;width:13.3%;color:var(--ink)}
+.phone-launch{pointer-events:auto;display:block;position:absolute;left:6.6%;top:51%;translate:0 -50%;width:34.3%;transform:rotate(-8deg);background:#0b0c10;border:.9cqw solid #101115;border-radius:4.9cqw;box-shadow:0 0 0 1px #67686a,0 0 0 2px #202127,0 2.6cqw 4.5cqw -1.1cqw #0b12274f,0 .5cqw 1.15cqw #050a1c38;cursor:zoom-in;transition:transform .3s ease}
+.phone-launch img{width:100%;height:auto;border-radius:4cqw}
+@media(hover:hover){.phone-launch:hover{transform:rotate(-5deg) translateY(-1.7%)}}
 
 /* Faixa de benefícios */
 .benefits{justify-content:center;background:var(--ink);color:var(--paper);padding:clamp(28px,2.45vw,39px) var(--gutter);position:relative}
@@ -127,9 +104,12 @@ h1>em{color:#f95814;font-style:normal;transform:skewX(-9deg);transform-origin:bo
 
 @media (min-width:1961px){
   .hero-inner,.nav-wrap{width:min(86vw,1500px)}
+  .cover{right:calc((100vw - 1960px)/2);overflow:visible;mask-image:linear-gradient(90deg,transparent 0,#000 2%,#000 99%,transparent 100%)}
+  .swash,.action-lines{display:none}
 }
-@media (max-width:1200px) and (min-width:861px){
+@media (max-width:1200px) and (min-width:860.01px){
   :root{--width:88vw}
+  .cover{width:56.5vw}
   .hero-text{width:47.5%}
   .hero-inner{padding-block:40px 46px}
   h1{font-size:8.3vw}
@@ -138,9 +118,13 @@ h1>em{color:#f95814;font-style:normal;transform:skewX(-9deg);transform-origin:bo
   .play{font-size:14px;gap:7px}
   .play .i{width:23px;height:23px}
   .intro{font-size:clamp(15.8px,1.55vw,17px);width:24em}
+  .action-lines{top:13%;width:7.3%}
   .availability{font-size:12.5px}
   .benefits{padding:28px 6vw}
   .nav{gap:18px;font-size:14px}
+  .phone-launch{width:35%;left:6.75%}
+  .swash{top:45%;width:12.4%;left:-10.2%}
+  .athlete{right:-10%;width:69.2%}
 }
 @media (max-width:1000px){
   .nav-wrap{gap:10px;height:74px}
@@ -149,13 +133,17 @@ h1>em{color:#f95814;font-style:normal;transform:skewX(-9deg);transform-origin:bo
   .logo{font-size:29px}
   .benefits li{font-size:15px}
 }
-@media (min-width:861px) and (max-width:989px){
+@media (min-width:860.01px) and (max-width:989px){
   .hero-text{width:49%}
   .hero-inner{padding-block:36px}
   .actions{gap:11px;flex-wrap:wrap}
   .actions .button,.actions .play{font-size:13px;padding-inline:13px;gap:7px}
   .actions .play{padding:0}
   .intro{width:96%}
+  .action-lines{top:15%}
+  .swash{top:42%}
+  .athlete{right:-13%;width:71.6%}
+  .sun{bottom:1%}
 }
 @media (max-width:860px){
   :root{--width:89vw}
@@ -178,11 +166,17 @@ h1>em{color:#f95814;font-style:normal;transform:skewX(-9deg);transform-origin:bo
   .actions .button{padding:15px 19px}
   .availability{font-size:12px;gap:8px;margin-top:10px}
 }
-@media (min-width:681px) and (max-width:860px){
+@media (min-width:680.01px) and (max-width:860px){
+  .cover{width:54vw}
   .hero-text{width:43%}
   .intro{font-size:clamp(15px,1.98vw,16px);width:99%}
   .actions{flex-direction:column;align-items:flex-start;gap:7px}
   .play{margin-left:5px}
+  .swash{display:none}
+  .sun{left:7%;width:103%;bottom:3%}
+  .athlete{width:80%;right:-27.8%}
+  .phone-launch{left:4.75%;width:41.7%;top:auto;bottom:10%;translate:0}
+  .action-lines{bottom:calc(10% + 47vw);top:auto;left:-2%;width:10%}
 }
 @media (max-width:680px){
   .nav-wrap{height:67px}
@@ -193,6 +187,13 @@ h1>em{color:#f95814;font-style:normal;transform:skewX(-9deg);transform-origin:bo
   h1>span{display:inline}
   h1>em{display:block;font-size:1.66em;margin-top:3px}
   .intro{width:100%;max-width:29em;font-size:16.5px;line-height:1.45}
+  .cover{width:min(100%,555px);height:min(93vw,515px)}
+  .sun{left:22%;width:86%;bottom:-9%}
+  .athlete{width:69%;right:-15.8%}
+  .phone-launch{width:36.6%;left:9.9%;top:52.5%}
+  .action-lines{left:.8%;top:3.5%;width:11%;transform:rotate(12deg)}
+  .swash{display:none}
+  .dots{left:-9%;width:55%}
   .benefits{gap:23px 12px;grid-template-columns:.94fr 1.06fr}
   .benefits li{font-size:14px;gap:9px}
   .actions{gap:15px}

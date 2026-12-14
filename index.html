@@ -7,7 +7,7 @@
   <meta name="description" content="Traga a ficha da academia para o Fichou! Importe PDF, foto ou planilha, marque suas séries e compare as cargas com o treino anterior, mesmo offline.">
   <title>Fichou! — Sua ficha de treino no bolso</title>
   <link rel="icon" href="assets/icone.png">
-  <link rel="stylesheet" href="fichou-home.css?v=capturas1">
+  <link rel="stylesheet" href="fichou-home.css?v=modelo1">
   <link rel="stylesheet" href="paginas.css">
   <script defer src="interacoes.js?v=capturas1"></script>
   <script defer src="paginas.js"></script>
@@ -16,6 +16,9 @@
   <a class="skip" href="#principal">Ir para o conteúdo</a>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <defs>
+      <filter id="ink-photo" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0.99 0 0 0 .023  0 .99 0 0 .062  0 0 .90 0 .159  0 0 0 1 0"/>
+      </filter>
       <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
       <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
       <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
@@ -82,16 +85,15 @@
         <div class="cover">
           <div class="sun"></div>
           <div class="dots"></div>
+          <img class="athlete" src="assets/atleta.webp" alt="" width="1192" height="1320" fetchpriority="high">
+          <div class="grain" aria-hidden="true"></div>
           <svg class="action-lines" viewBox="0 0 100 80" aria-hidden="true" fill="currentColor">
             <path d="M91 51C85 47 68 14 67 9c0-7 7-9 10-4l17 43c1 3-1 5-3 3Z"/>
             <path d="M69 59C56 53 25 33 21 29c-4-6 0-11 6-8l45 34c3 3 1 6-3 4Z"/>
             <path d="M55 78C31 76 9 74 5 73c-6-1-5-11 2-10l49 10c4 1 3 5-1 5Z"/>
           </svg>
-          <button type="button" class="app-shot training" data-gallery="1" aria-label="Ampliar captura do modo treino no Android">
+          <button type="button" class="phone-launch" data-gallery="1" aria-label="Ampliar captura do modo treino no Android">
             <img src="assets/treino.png" width="1080" height="2400" alt="Supino reto com barra no Fichou!, com duas séries de 52,5 kg registradas e descanso em andamento" fetchpriority="high">
-          </button>
-          <button type="button" class="app-shot history" data-gallery="5" aria-label="Ampliar captura do histórico no Android">
-            <img src="assets/historico.png" width="1080" height="2400" alt="Histórico do Fichou! com o volume de oito semanas e as maiores cargas registradas" fetchpriority="high">
           </button>
           <svg aria-hidden="true" class="swash" viewBox="0 0 148 96" fill="currentColor">
             <path d="M3 82c29 5 54-9 67-27 16-23 0-42-12-27-15 20 19 31 38 27 19-4 34-15 44-37 1-4 6-3 5 1-9 27-29 39-49 42-22 4-57-12-44-35 15-24 44-2 23 32C60 82 25 91 3 85c-3-1-3-4 0-3Z"/>
