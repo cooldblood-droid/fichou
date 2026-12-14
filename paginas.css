@@ -180,3 +180,7 @@
   .help-search{padding-left:11px}
   .help-filters button{gap:6px}
 }
+
+details[id]{scroll-margin-top:18px}
+details[id] p a{display:inline-block;max-width:100%;vertical-align:top}
+@media(scripting:none){.step button svg,.help-search,.help-filters{display:none}}

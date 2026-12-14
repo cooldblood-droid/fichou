@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://appfichou.com/</loc>
+    <image:image><image:loc>https://appfichou.com/assets/importacao.png</image:loc></image:image>
+    <image:image><image:loc>https://appfichou.com/assets/treino.png</image:loc></image:image>
+    <image:image><image:loc>https://appfichou.com/assets/troca.png</image:loc></image:image>
+    <image:image><image:loc>https://appfichou.com/assets/relatorios.png</image:loc></image:image>
+    <image:image><image:loc>https://appfichou.com/assets/evolucao.png</image:loc></image:image>
+    <image:image><image:loc>https://appfichou.com/assets/historico.png</image:loc></image:image>
+    <image:image><image:loc>https://appfichou.com/assets/guia.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://appfichou.com/suporte.html</loc>
+  </url>
+  <url>
+    <loc>https://appfichou.com/privacidade.html</loc>
+  </url>
+</urlset>

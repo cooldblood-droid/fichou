@@ -10,6 +10,15 @@
   const pages = many("main[data-page]")
   const names = {inicio:document.title,privacidade:"Política de Privacidade — Fichou!",suporte:"Suporte — Fichou!"}
 
+  // Os links públicos apontam para a raiz canônica. O ZIP abre também por arquivo local.
+  if(!bundle && location.protocol==="file:"){
+    many('a[href^="./#"]').forEach(a=>a.setAttribute("href","index.html"+a.hash))
+  }
+  many(".step button").forEach(button=>{
+    const text=document.getElementById(button.getAttribute("aria-controls"))
+    if(text)text.hidden=button.getAttribute("aria-expanded")!=="true"
+  })
+
   // No arquivo portátil, os links das três páginas funcionam com e sem conexão.
   function navigate(event) {
     const id=location.hash.slice(1) || "inicio"
@@ -128,6 +137,14 @@
     })
     filterQuestions()
   }
+  // As perguntas podem ser abertas pelo link direto, inclusive em uma nova visita.
+  function revealQuestion(){
+    const question=document.getElementById(location.hash.slice(1))
+    if(!question || !question.matches("details[id]"))return
+    if(question.hidden && search)one("#clear-filters").click()
+    question.open=true
+    question.scrollIntoView({block:"start",behavior:"instant"})
+  }
   if(bundle){
     window.addEventListener("hashchange",navigate)
     document.addEventListener("click",e=>{
@@ -140,4 +157,6 @@
     })
     navigate()
   }
+  window.addEventListener("hashchange",revealQuestion)
+  revealQuestion()
 })()

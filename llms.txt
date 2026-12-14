@@ -1,0 +1,18 @@
+# Fichou!
+
+> Aplicativo de musculação para importar a ficha do professor, registrar séries e consultar as cargas anteriores. Desenvolvido por João Felipe Muller.
+
+## Site oficial
+
+- [Fichou!](https://appfichou.com/): teste fechado no Android pela Google Play. A versão para iPhone está em preparação.
+- [Como funciona](https://appfichou.com/#como-funciona): importação por foto, PDF, planilha ou texto. Registro de cargas, repetições e descanso.
+- [Uso offline](https://appfichou.com/#treino-offline): é possível treinar e ver o histórico sem conexão. Não exige cadastro.
+- [Fichou! Plus](https://appfichou.com/#fichou-plus): assinatura opcional no Brasil de R$ 14,90 por mês ou R$ 99,90 por ano. Importação, treino e histórico são gratuitos.
+
+## Ajuda e privacidade
+
+- [Suporte](https://appfichou.com/suporte.html): perguntas frequentes e contato com o desenvolvedor.
+- [Importar a ficha do professor](https://appfichou.com/suporte.html#importar-ficha)
+- [Usar um treino recebido no WhatsApp](https://appfichou.com/suporte.html#treino-whatsapp)
+- [Fazer backup e mudar de celular](https://appfichou.com/suporte.html#transferir-treinos)
+- [Política de privacidade](https://appfichou.com/privacidade.html): armazenamento local, permissões, diagnóstico, backup e exclusão de dados.
