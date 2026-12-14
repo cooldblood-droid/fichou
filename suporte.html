@@ -7,18 +7,15 @@
   <meta name="description" content="Encontre respostas sobre importação de fichas, cronômetro, histórico, Fichou! Plus e backup. Entre em contato com o desenvolvedor.">
   <title>Suporte — Fichou!</title>
   <link rel="icon" href="assets/icone.png">
-  <link rel="stylesheet" href="fichou-home.css">
+  <link rel="stylesheet" href="fichou-home.css?v=capturas1">
   <link rel="stylesheet" href="paginas.css">
-  <script defer src="interacoes.js"></script>
+  <script defer src="interacoes.js?v=capturas1"></script>
   <script defer src="paginas.js"></script>
 </head>
 <body id="inicio">
   <a class="skip" href="#suporte">Ir para o conteúdo</a>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <filter id="ink-photo" color-interpolation-filters="sRGB">
-        <feColorMatrix type="matrix" values="0.99 0 0 0 .023  0 .99 0 0 .062  0 0 .90 0 .159  0 0 0 1 0"/>
-      </filter>
       <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
       <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
       <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
@@ -206,7 +203,7 @@
     <div class="gallery-inner">
       <button type="button" class="round close" data-close aria-label="Fechar galeria"><svg class="i"><use href="#close"/></svg></button>
       <div class="gallery-frame">
-        <img id="full-screen" alt="" width="864" height="1920">
+        <button id="zoom-shot" type="button" aria-label="Ampliar captura" aria-pressed="false"><img id="full-screen" alt="" width="1080" height="2400"></button>
       </div>
       <div class="gallery-control">
         <div aria-live="polite" aria-atomic="true">
@@ -219,19 +216,19 @@
           <span id="counter"></span>
           <button type="button" class="round" id="forward" aria-label="Próxima tela"><svg class="i"><use href="#right"/></svg></button>
         </div>
-        <p class="caption-end">Telas reais do app com dados de exemplo.</p>
+        <p class="caption-end">Capturas do Android com dados de exemplo. Toque na imagem para ampliar.</p>
       </div>
     </div>
   </dialog>
 
   <div hidden id="captures">
-    <img src="assets/tela-0.webp" alt="" loading="lazy">
-    <img src="assets/tela-1.webp" alt="" loading="lazy">
-    <img src="assets/tela-2.webp" alt="" loading="lazy">
-    <img src="assets/tela-3.webp" alt="" loading="lazy">
-    <img src="assets/tela-4.webp" alt="" loading="lazy">
-    <img src="assets/tela-5.webp" alt="" loading="lazy">
-    <img src="assets/tela-6.webp" alt="" loading="lazy">
+    <img data-src="assets/importacao.png" alt="">
+    <img data-src="assets/treino.png" alt="">
+    <img data-src="assets/troca.png" alt="">
+    <img data-src="assets/relatorios.png" alt="">
+    <img data-src="assets/evolucao.png" alt="">
+    <img data-src="assets/historico.png" alt="">
+    <img data-src="assets/guia.png" alt="">
   </div>
 </body>
 </html>
