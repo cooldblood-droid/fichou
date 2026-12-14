@@ -1,80 +1,237 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Suporte do Fichou!</title>
-<meta name="description" content="Respostas para as dúvidas mais comuns do Fichou! e como falar com o desenvolvedor.">
-<meta name="color-scheme" content="light dark">
-<link rel="icon" type="image/png" href="img/icone-64.png">
-<link rel="stylesheet" href="estilo.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#faf8f1">
+  <meta name="description" content="Encontre respostas sobre importação de fichas, cronômetro, histórico, Fichou! Plus e backup. Entre em contato com o desenvolvedor.">
+  <title>Suporte — Fichou!</title>
+  <link rel="icon" href="assets/icone.png">
+  <link rel="stylesheet" href="fichou-home.css">
+  <link rel="stylesheet" href="paginas.css">
+  <script defer src="interacoes.js"></script>
+  <script defer src="paginas.js"></script>
 </head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="img/icone-64.png" width="36" height="36" alt="">Fichou!</a>
-    <nav aria-label="Principal">
-      <a href="privacidade.html">Privacidade</a>
-      <a href="suporte.html" aria-current="page">Suporte</a>
-    </nav>
-  </div>
-</header>
+<body id="inicio">
+  <a class="skip" href="#suporte">Ir para o conteúdo</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="ink-photo" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0.99 0 0 0 .023  0 .99 0 0 .062  0 0 .90 0 .159  0 0 0 1 0"/>
+      </filter>
+      <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+      <symbol id="add" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 7.8a.4.4 0 0 0-.6.4v7.6a.4.4 0 0 0 .6.4l6-3.85a.4.4 0 0 0 0-.7Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="android" viewBox="0 0 24 24">
+        <path d="m5.1 4.5 2.4 4.1m11.4-4.1-2.4 4.1" fill="none" stroke-width="1.45"/>
+        <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M.5 18.8C1 12.45 5.6 7.8 12 7.8c6.5 0 11.1 4.65 11.5 11ZM7 13a1.1 1.1 0 1 0 0 2.2A1.1 1.1 0 0 0 7 13Zm10 0a1.1 1.1 0 1 0 0 2.2A1.1 1.1 0 0 0 17 13Z"/>
+      </symbol>
+      <symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 8v4l3 1.5M20 6l-1.6 1.6"/></symbol>
+      <symbol id="weight" viewBox="0 0 24 24"><path d="M6.6 12h10.8M1.3 9.4v5.2m21.4-5.2v5.2M.5 12h2.9M20.6 12h2.9"/><rect x="3.4" y="6" width="3.2" height="12" rx=".9"/><rect x="17.4" y="6" width="3.2" height="12" rx=".9"/></symbol>
+      <symbol id="more" viewBox="0 0 24 24"><path d="M5 12h.1m6.9 0h.1m6.9 0h.1" stroke-width="3.4"/></symbol>
+      <symbol id="import" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 15v5h16v-5"/></symbol>
+      <symbol id="userskip" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M17 7l5 5M22 7l-5 5"/></symbol>
+      <symbol id="nosignal" viewBox="0 0 24 24"><path d="m2 2 20 20M1 8a17 17 0 0 1 4.6-2.7m4.7-.94A17 17 0 0 1 23 8M4.5 11.7a11 11 0 0 1 4.95-2.4m5.25.14a11 11 0 0 1 4.8 2.26M8 15.5a6 6 0 0 1 7.3-.46"/><circle fill="currentColor" stroke="none" cx="12" cy="19.5" r="1.65"/></symbol>
+      <symbol id="noads" viewBox="0 0 24 24"><path d="M2 2l20 20M9 8 5 8.5a2.8 2.8 0 0 0-2.5 2.9v1.2A2.6 2.6 0 0 0 5 15.3l3.8.4 10 4M13 6.5l6-3V14M21.7 9.4a5 5 0 0 1 0 5.2M6.2 15.8l1.5 5h3.1l-1.4-4.6"/></symbol>
+      <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3.7 5.4v6.3c0 5.3 3.7 8.3 8.3 10.3 4.6-2 8.3-5.1 8.3-10.3V5.4L12 2Z"/><path d="m8.2 12 2.6 2.6 5.1-5.2"/></symbol>
+      <symbol id="history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 1 2.08 5.76M3 6v6h5m4-5v5l3 1.7"/></symbol>
+      <symbol id="trend" viewBox="0 0 24 24"><path d="m2 18 7-7 4 4 9-10M16 5h6v6"/></symbol>
+      <symbol id="steps" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.1M3 12h.1M3 19h.1"/></symbol>
+      <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="eye" viewBox="0 0 24 24"><path d="M1 12C6 2 18 2 23 12 18 22 6 22 1 12Z"/><circle cx="12" cy="12" r="3.4"/></symbol>
+      <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.6"/><path d="M15 4a2 2 0 0 0-2-1.5H5A2.5 2.5 0 0 0 2.5 5v8A2 2 0 0 0 4 15"/></symbol>
+    </defs>
+  </svg>
 
-<main class="doc">
-  <div class="wrap narrow">
-    <h1>Suporte</h1>
-    <p class="data">Dúvidas, problemas ou sugestões sobre o Fichou! no Android e no iPhone.</p>
-
-    <div class="resumo">
-      <p><strong>Fale com o desenvolvedor</strong></p>
-      <p>Escreva para <span class="email">appfichou@gmail.com</span>. Diga o modelo do aparelho, a versão do Android ou do iOS e o que aconteceu. Não envie fichas ou fotos pessoais, a menos que peçam.</p>
+  <header class="top">
+    <div class="wrap nav-wrap">
+      <a class="logo" href="index.html#inicio" aria-label="Fichou! Início">
+        <img src="assets/icone.png" width="44" height="44" alt=""><span>Fichou<b>!</b></span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="index.html#como-funciona">Como funciona</a>
+        <button type="button" data-gallery="0">Telas do app</button>
+        <a href="index.html#fichou-plus">Fichou! Plus</a>
+        <a href="index.html#duvidas">Dúvidas</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="suporte.html" aria-current="page">Suporte</a>
+      </nav>
+      <div class="top-actions">
+        <button class="button navy small" type="button" data-test>Quero testar <svg class="i"><use href="#ne"/></svg></button>
+        <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+      </div>
     </div>
+  </header>
 
-    <h2>Perguntas frequentes</h2>
+  <main id="suporte" data-page="suporte" class="document-page">
+    <div class="doc-hero help-hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="doc-intro wrap">
+        <div class="doc-copy">
+          <p class="kicker"><span class="slashes"></span> Suporte do Fichou!</p>
+          <h1>Como podemos <em>ajudar?</em></h1>
+          <div class="help-search" role="search">
+            <svg class="i" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.25" cy="10.25" r="7.25"/><path d="m16 16 5.5 5.5"/></svg>
+            <input type="search" id="help-query" aria-label="Buscar nas perguntas frequentes" placeholder="Buscar por ficha, backup, Plus…" autocomplete="off" maxlength="120">
+            <button type="button" id="reset-query" aria-label="Limpar busca" hidden><svg class="i " aria-hidden="true"><use href="#close"/></svg></button>
+          </div>
+        </div>
+        <div class="doc-art" aria-hidden="true"><div class="doc-orb"></div><svg viewBox="0 0 400 310" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true" focusable="false">
+  <g stroke="#0c193c" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-10 162 138)">
+      <path d="M80 58h152q38 0 38 38v68q0 38-38 38h-72l-60 38 10-38H80q-38 0-38-38V96q0-38 38-38Z" fill="#0c193c" stroke-width="6"/>
+      <path d="M72 48h152q38 0 38 38v68q0 38-38 38h-72l-60 38 10-38H72q-38 0-38-38V86q0-38 38-38Z" fill="#fffdf6" stroke-width="7"/>
+      <g fill="#0c193c" stroke="none">
+        <circle cx="100" cy="119" r="12"/><circle cx="145" cy="119" r="12"/><circle cx="190" cy="119" r="12"/>
+      </g>
+    </g>
+    <g transform="rotate(10 267 200)">
+      <path d="M218 144h118q32 0 32 32v48q0 32-32 32h-9l6 30-53-30h-62q-32 0-32-32v-48q0-32 32-32Z" fill="#0c193c" stroke-width="7"/>
+      <path d="M210 134h118q32 0 32 32v48q0 32-32 32h-9l6 30-53-30h-62q-32 0-32-32v-48q0-32 32-32Z" fill="#0c193c" stroke-width="7"/>
+      <path d="m241 188 18 19 37-39" stroke="#ff7834" stroke-width="14"/>
+    </g>
+    <path d="m276 59 10-24m6 36 34-25m-22 42 26-5" stroke-width="6"/>
+    <path d="m72 222-28 18m45-5-11 26m-15-59-24 1" stroke-width="6"/>
+  </g>
+</svg>
+</div>
+      </div>
+    </div>
+    <div class="wrap doc-body help-body">
+      <aside class="doc-side help-side">
+        <h2 class="side-heading">Assuntos</h2>
+        <div class="help-filters" role="group" aria-label="Filtrar perguntas por assunto">
+          <button type="button" data-filter="0" aria-pressed="true"><svg class="i " aria-hidden="true"><use href="#grid"/></svg><span>Todos os assuntos</span></button>
+          <button type="button" data-filter="1" aria-pressed="false"><svg class="i " aria-hidden="true"><use href="#weight"/></svg><span>Fichas e treinos</span></button>
+          <button type="button" data-filter="2" aria-pressed="false"><svg class="i " aria-hidden="true"><use href="#trend"/></svg><span>Fichou! Plus</span></button>
+          <button type="button" data-filter="3" aria-pressed="false"><svg class="i " aria-hidden="true"><use href="#shield"/></svg><span>Dados e privacidade</span></button>
+        </div>
+        <a class="inline jump-contact" href="#contato">Falar com o suporte <svg class="i " aria-hidden="true"><use href="#right"/></svg></a>
+      </aside>
+      <section class="help-results" aria-labelledby="help-title">
+        <h2 id="help-title">Perguntas frequentes</h2>
+        <p class="result-count" aria-live="polite"></p>
+        <div class="questions help-list">
+          <details name="ajuda" data-group="1" data-terms="importar pdf foto excel planilha whatsapp">
+            <summary>Como importo a ficha do meu professor?<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>Toque em Importar e escolha o PDF, a foto ou a planilha da ficha. Também dá para abrir o arquivo em outro app e escolher o Fichou!, ou colar o texto de um treino. O app mostra o que reconheceu e você ajusta nomes, séries, repetições e dias antes de aplicar.</p>
+          </details>
+          <details name="ajuda" data-group="1" data-terms="digitar leitura foto reconhecimento">
+            <summary>O app leu a foto errado. O que faço?<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>Tire a foto reta, com boa luz e a ficha inteira no quadro. Você pode corrigir qualquer linha na tela de conferência antes de salvar. Se a ficha existe em PDF ou planilha, a leitura costuma ser mais exata.</p>
+          </details>
+          <details name="ajuda" data-group="1" data-terms="notificações alarme cronômetro">
+            <summary>O aviso de fim do descanso chega atrasado.<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>Permita as notificações do Fichou!. No Android, aceite também a permissão "Alarmes e lembretes" quando o app oferecer, ou ative em Perfil. Em alguns aparelhos, retirar o app da economia de bateria ajuda.</p>
+          </details>
+          <details name="ajuda" data-group="2" data-terms="preço valor preços mensal anual plano gratuito grátis cobrança assinatura">
+            <summary>Quanto custa o Fichou! Plus?<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>O Fichou! continua gratuito para importar fichas, registrar séries e consultar o histórico. A assinatura opcional do <a href="index.html#fichou-plus">Fichou! Plus</a> custa <strong>R$ 14,90 por mês</strong> ou <strong>R$ 99,90 por ano</strong>. Os dois planos liberam os mesmos recursos.</p>
+          </details>
+          <details name="ajuda" data-group="2" data-terms="restaurar comprei contratado pagamento erro">
+            <summary>Assinei o Plus e ele não aparece. O que faço?<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>Abra <strong>Mais → Fichou! Plus</strong> e use a opção de restaurar compra com a mesma conta da Google Play ou da App Store usada na assinatura. Se o Plus continuar bloqueado, <a href="#contato">fale com o suporte</a> e informe a data da assinatura.</p>
+          </details>
+          <details name="ajuda" data-group="2" data-terms="relogio smart watch calorias">
+            <summary>As calorias do relógio não aparecem (Android).<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>Esse recurso é do Plus e exige Android 14 ou mais novo. Confira se o app do relógio (Zepp, Samsung Health, Garmin e outros) envia os treinos ao Health Connect, escolha a data certa na tela de calorias e toque em "Puxar do relógio". No iPhone, a leitura do app Saúde ainda não existe.</p>
+          </details>
+          <details name="ajuda" data-group="3" data-terms="trocar backup cópia segurança recuperar">
+            <summary>Como passo meus treinos para outro celular?<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>No celular antigo, abra Mais, Treinos salvos, Cópia de segurança e toque em Exportar backup. Envie o arquivo para você mesmo. No celular novo, abra o mesmo lugar e toque em Restaurar backup. O arquivo funciona entre Android e iPhone.</p>
+          </details>
+          <details name="ajuda" data-group="3" data-terms="excluir deletar remover conta">
+            <summary>Como apago meus dados?<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>Não há conta. No Android, abra as configurações do app, toque em Armazenamento e em Limpar dados, ou desinstale o app. No iPhone, remova o app. Backups que você exportou ficam onde foram salvos e precisam ser apagados de lá.</p>
+          </details>
+          <details name="ajuda" data-group="3" data-terms="privacidade lgpd política">
+            <summary>Onde vejo como o app usa meus dados?<svg class="i " aria-hidden="true"><use href="#add"/></svg></summary>
+            <p>Consulte a <a href="privacidade.html">Política de Privacidade</a> para saber quais dados ficam no celular, como funciona a leitura das fichas e quando você pode apagar suas informações.</p>
+          </details>
+        </div>
+        <div class="no-results" hidden>
+          <h3>Nenhuma resposta encontrada.</h3>
+          <p>Tente outro termo ou <a href="#contato">fale com o suporte</a>.</p>
+          <button class="inline" type="button" id="clear-filters">Ver todas as perguntas <svg class="i " aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </section>
+    </div>
+    <section class="bottom-cta doc-cta" id="contato" aria-labelledby="help-contact" tabindex="-1">
+      <div class="wrap end-inner">
+        <div>
+          <h2 id="help-contact">Ainda precisa de ajuda?</h2>
+          <p>Escreva para <a href="mailto:appfichou@gmail.com">appfichou@gmail.com</a>. Inclua o modelo do celular, a versão do Android ou iOS e o que aconteceu. Evite enviar fichas ou fotos pessoais.</p>
+        </div>
+        <a class="button navy" href="mailto:appfichou@gmail.com?subject=Suporte%20do%20Fichou%21&amp;body=Modelo%20do%20celular%3A%20%0AAndroid%20ou%20iOS%20e%20vers%C3%A3o%3A%20%0AO%20que%20aconteceu%3A%20"><svg class="i " aria-hidden="true"><use href="#mail"/></svg> Escrever e-mail</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <div>
+      <a class="logo" href="index.html#inicio" aria-label="Fichou! Voltar ao início"><img src="assets/icone.png" width="44" height="44" alt=""><span>Fichou<b>!</b></span></a>
+      <nav aria-label="Rodapé">
+        <a href="mailto:appfichou@gmail.com">appfichou@gmail.com</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="suporte.html" aria-current="page">Suporte</a>
+        <a class="round" href="#suporte" aria-label="Voltar ao topo"><svg class="i up"><use href="#right"/></svg></a>
+      </nav>
+    </div>
+    <div class="legal">
+      <span>© Fichou! · João Felipe Muller</span>
+      <span>O Fichou! organiza seu treino. Siga a orientação de um profissional de educação física.</span>
+    </div>
+  </footer>
 
-    <details>
-      <summary>Como importo a ficha do meu professor?</summary>
-      <p>Toque em Importar e escolha o PDF, a foto ou a planilha da ficha. Também dá para abrir o arquivo em outro app e escolher o Fichou!, ou colar o texto de um treino. O app mostra o que reconheceu e você ajusta nomes, séries, repetições e dias antes de aplicar.</p>
-    </details>
-    <details>
-      <summary>O app leu a foto errado. O que faço?</summary>
-      <p>Tire a foto reta, com boa luz e a ficha inteira no quadro. Você pode corrigir qualquer linha na tela de conferência antes de salvar. Se a ficha existe em PDF ou planilha, a leitura costuma ser mais exata.</p>
-    </details>
-    <details>
-      <summary>Como passo meus treinos para outro celular?</summary>
-      <p>No celular antigo, abra Mais, Treinos salvos, Cópia de segurança e toque em Exportar backup. Envie o arquivo para você mesmo. No celular novo, abra o mesmo lugar e toque em Restaurar backup. O arquivo funciona entre Android e iPhone.</p>
-    </details>
-    <details>
-      <summary>Comprei o Plus e ele não aparece. E agora?</summary>
-      <p>Abra Mais, Fichou! Plus e toque em "Já comprei: restaurar compra". Use a mesma conta da loja (Google ou Apple) com a qual comprou. Se o Plus continuar bloqueado, escreva para o contato acima com a data da compra.</p>
-    </details>
-    <details>
-      <summary>As calorias do relógio não aparecem (Android).</summary>
-      <p>Esse recurso é do Plus e exige Android 14 ou mais novo. Confira se o app do relógio (Zepp, Samsung Health, Garmin e outros) envia os treinos ao Health Connect, escolha a data certa na tela de calorias e toque em "Puxar do relógio". No iPhone, a leitura do app Saúde ainda não existe.</p>
-    </details>
-    <details>
-      <summary>O aviso de fim do descanso chega atrasado.</summary>
-      <p>Permita as notificações do Fichou!. No Android, aceite também a permissão "Alarmes e lembretes" quando o app oferecer, ou ative em Perfil. Em alguns aparelhos, retirar o app da economia de bateria ajuda.</p>
-    </details>
-    <details>
-      <summary>Como apago meus dados?</summary>
-      <p>Não há conta. No Android, abra as configurações do app, toque em Armazenamento e em Limpar dados, ou desinstale o app. No iPhone, remova o app. Backups que você exportou ficam onde foram salvos e precisam ser apagados de lá.</p>
-    </details>
-    <details>
-      <summary>Onde vejo o que o app faz com meus dados?</summary>
-      <p>Na <a href="privacidade.html">política de privacidade</a>. Em resumo, tudo fica no seu aparelho.</p>
-    </details>
+  <dialog id="access" aria-labelledby="access-title">
+    <div class="modal-inner access-inner">
+      <button type="button" class="round close" data-close aria-label="Fechar"><svg class="i"><use href="#close"/></svg></button>
+      <p class="kicker"><svg class="i"><use href="#android"/></svg> Teste no Android</p>
+      <h2 id="access-title">Peça seu acesso.</h2>
+      <p>O Fichou! está em teste na Google Play. Envie um e-mail para saber como participar.</p>
+      <div class="email-block">
+        <span id="email">appfichou@gmail.com</span>
+        <button type="button" class="copy" data-copy aria-label="Copiar endereço de e-mail" title="Copiar endereço de e-mail"><svg class="i"><use href="#copy"/></svg><span>Copiar</span></button>
+      </div>
+      <a id="compose" class="button primary" href="mailto:appfichou@gmail.com?subject=Quero%20testar%20o%20Fichou%21%20no%20Android&amp;body=Ol%C3%A1%21%20Quero%20participar%20do%20teste%20do%20Fichou%21%20no%20Android.%20Como%20fa%C3%A7o%20para%20receber%20o%20acesso%3F"><svg class="i"><use href="#mail"/></svg> Abrir meu e-mail</a>
+      <p id="copy-status" aria-live="polite">Você pode revisar a mensagem antes de enviar.</p>
+      <p class="ios">Usa iPhone? A versão para iOS está em preparação.</p>
+    </div>
+  </dialog>
+
+  <dialog id="gallery" aria-labelledby="gallery-title">
+    <div class="gallery-inner">
+      <button type="button" class="round close" data-close aria-label="Fechar galeria"><svg class="i"><use href="#close"/></svg></button>
+      <div class="gallery-frame">
+        <img id="full-screen" alt="" width="864" height="1920">
+      </div>
+      <div class="gallery-control">
+        <div aria-live="polite" aria-atomic="true">
+          <p class="kicker" id="gallery-tag"></p>
+          <h2 id="gallery-title"></h2>
+          <p id="caption"></p>
+        </div>
+        <div class="gallery-nav">
+          <button type="button" class="round" id="back" aria-label="Tela anterior"><svg class="i left"><use href="#right"/></svg></button>
+          <span id="counter"></span>
+          <button type="button" class="round" id="forward" aria-label="Próxima tela"><svg class="i"><use href="#right"/></svg></button>
+        </div>
+        <p class="caption-end">Telas reais do app com dados de exemplo.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <div hidden id="captures">
+    <img src="assets/tela-0.webp" alt="" loading="lazy">
+    <img src="assets/tela-1.webp" alt="" loading="lazy">
+    <img src="assets/tela-2.webp" alt="" loading="lazy">
+    <img src="assets/tela-3.webp" alt="" loading="lazy">
+    <img src="assets/tela-4.webp" alt="" loading="lazy">
+    <img src="assets/tela-5.webp" alt="" loading="lazy">
+    <img src="assets/tela-6.webp" alt="" loading="lazy">
   </div>
-</main>
-
-<footer class="rodape">
-  <div class="wrap">
-    <span>Fichou! · Seu caderno de treino · João Felipe Muller</span>
-    <nav aria-label="Rodapé">
-      <a href="./">Início</a>
-      <a href="privacidade.html">Política de privacidade</a>
-    </nav>
-  </div>
-</footer>
 </body>
 </html>
