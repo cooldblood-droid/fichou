@@ -307,7 +307,7 @@ td:first-child,th:first-child{text-align:left}
 .report-tabs button[aria-pressed="true"]{color:#ff9b65;border-color:#ff742a}
 .report-view{display:block;width:100%;aspect-ratio:1.45;position:relative;border-radius:17px;overflow:hidden;background:#f5f0e6;box-shadow:0 17px 36px #050b1e3b;cursor:zoom-in}
 .report-view img{width:100%;position:absolute;top:0;left:0;transform:translateY(-56.15%)}
-.report-view[data-gallery="3"] img{transform:translateY(-31%)}
+.report-view[data-gallery="3"] img{transform:translateY(-31.5%)}
 .report-footer{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;justify-content:space-between;margin-top:14px}
 .report-footer span{font-size:13px;color:#ced3e3}
 .report-footer .inline{font-size:15px;min-height:42px;color:white}
