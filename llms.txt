@@ -1,6 +1,6 @@
 # Fichou!
 
-> Aplicativo de musculação para importar a ficha do professor, registrar séries e consultar as cargas anteriores. Desenvolvido por João Felipe Muller.
+> Aplicativo de musculação para importar a ficha do professor, registrar séries e consultar as cargas anteriores.
 
 ## Site oficial
 
