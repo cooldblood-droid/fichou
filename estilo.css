@@ -83,9 +83,8 @@ a:hover { text-decoration-thickness: 2px; }
 .hero .telas img { width: min(46%, 230px); border-radius: 18px 18px 0 0; box-shadow: var(--shadow); }
 .hero .telas img:first-child { margin-bottom: 28px; }
 .status { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 0; }
-.chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: .92rem; border: 1px solid rgba(255,255,255,.3); color: var(--on-navy); text-decoration: none; }
-.chip.on { background: var(--accent); color: var(--accent-ink); border-color: transparent; padding: 10px 20px; }
-a.chip.on:hover { filter: brightness(1.08); text-decoration: none; }
+.chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: .92rem; border: 1px solid rgba(255,255,255,.3); color: var(--on-navy); }
+.chip.on { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
 
 /* Blocos */
 section { padding-block: 56px; }
