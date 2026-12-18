@@ -81,6 +81,7 @@ h1>em{color:#f95814;font-style:normal;transform:skewX(-9deg);transform-origin:bo
 .play .i{height:28px;width:28px;stroke-width:1.7;transition:transform .2s,color .2s}
 .availability{margin:17px 0 0 5px;color:#555e71;gap:10px;font-size:13px;letter-spacing:.006em;font-weight:570}
 .availability span{display:block;height:7px;width:7px;border-radius:100%;background:#248453;box-shadow:0 0 0 4px #24845314}
+.availability.pending span{background:#b66a12;box-shadow:0 0 0 4px #b66a121f}
 .availability i{display:inline-block;width:3px;height:3px;border-radius:100%;background:#737988}
 /* Capa com a modelo e a captura original do treino no Android. */
 .cover{position:absolute;container-type:inline-size;bottom:0;right:0;height:100%;width:min(56vw,870px);isolation:isolate;pointer-events:none}
