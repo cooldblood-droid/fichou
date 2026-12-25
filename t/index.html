@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Ficha de treino · Fichou!</title>
+<meta name="description" content="Abra esta ficha de treino no Fichou! e comece a treinar.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Recebi uma ficha de treino no Fichou!">
+<meta property="og:description" content="Toque para ver os exercícios e abrir no app.">
+<meta property="og:image" content="https://appfichou.com/assets/previa-fichou.jpg">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#faf8f1">
+<link rel="icon" type="image/png" href="/assets/icone.png">
+<link rel="stylesheet" href="/t/ficha.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Fichou! Início"><img src="/assets/icone.png" width="40" height="40" alt=""><span>Fichou<b>!</b></span></a>
+  </div>
+</header>
+<main class="wrap ficha">
+  <p class="kicker-ficha" id="de">Ficha de treino</p>
+  <h1 id="titulo">Abrindo a ficha…</h1>
+  <p class="sub" id="resumo"></p>
+  <div id="acoes" hidden>
+    <p><a class="botao" id="abrir" href="https://play.google.com/store/apps/details?id=com.treinoatlas.app">Abrir no Fichou!</a></p>
+    <p class="aviso" id="ajuda">Ainda não tem o app? <a href="https://play.google.com/store/apps/details?id=com.treinoatlas.app">Instale pela Google Play</a>, volte à conversa e toque no link de novo.</p>
+  </div>
+  <div id="fichas"></div>
+  <p class="aviso" id="rodape" hidden>A ficha está dentro do próprio link. Ela não é enviada nem guardada neste site. Ajuste cargas e exercícios com o seu professor.</p>
+  <noscript><p>Ative o JavaScript do navegador para ver a ficha, ou abra o link pelo app Fichou!.</p></noscript>
+</main>
+<script src="/t/exercicios.js"></script>
+<script src="/t/ficha.js"></script>
+</body>
+</html>

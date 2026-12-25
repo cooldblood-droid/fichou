@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.treinoatlas.app",
+      "sha256_cert_fingerprints": [
+        "78:FB:42:6D:3F:10:55:53:05:CB:67:BB:E7:B6:CC:2F:79:F2:6C:9F:D6:6D:91:75:37:13:28:F1:F7:F2:01:D9",
+        "B2:31:13:66:21:4A:40:CD:FC:47:A8:55:58:42:EB:49:61:AE:E6:93:FF:7B:17:5F:A0:17:F8:5A:83:66:36:41"
+      ]
+    }
+  }
+]

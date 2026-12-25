@@ -79,7 +79,7 @@
         "breadcrumb": {
           "@id": "https://appfichou.com/privacidade.html#caminho"
         },
-        "dateModified": "2026-12-14"
+        "dateModified": "2026-12-25"
       },
       {
         "@type": "ImageObject",
@@ -172,7 +172,7 @@
           <p class="kicker"><span class="slashes"></span> Seus dados no Fichou!</p>
           <h1>Política de <em>privacidade.</em></h1>
           <p class="doc-description">Para o Fichou! no Android e no iPhone.</p>
-          <p class="doc-date">Atualizada em <time datetime="2026-12-14">14 de dezembro de 2026</time></p>
+          <p class="doc-date">Atualizada em <time datetime="2026-12-25">25 de dezembro de 2026</time></p>
         </div>
         <div class="doc-art" aria-hidden="true"><div class="doc-orb"></div><svg viewBox="0 0 400 310" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
   <g stroke="#0c193c" stroke-linecap="round" stroke-linejoin="round">
@@ -228,6 +228,8 @@
           <li>Fichas de treino (exercícios, séries, repetições e cargas), treinos salvos com nome e exercícios criados por você.</li>
           <li>Registros dos treinos feitos (data, duração, séries, cargas e calorias), favoritos, tema de cores e preferências.</li>
           <li>Nomes de exercícios reconhecidos a partir de uma foto, PDF ou planilha que você escolheu importar.</li>
+          <li>Peso e medidas do corpo, anotações sobre exercícios e meta de treinos da semana.</li>
+          <li>No modo professor, seu nome, o nome dos alunos, uma observação opcional e as fichas que você montou para eles.</li>
           <li>Uma indicação interna de acesso ao Fichou! Plus.</li>
           </ul>
           <p>Fotos, PDFs e planilhas só são lidos quando você os escolhe ou os envia ao app, e o arquivo original não é enviado ao desenvolvedor. No iPhone, a câmera só é usada quando você escolhe fotografar a ficha. Não há cadastro e o app não pede acesso aos seus contatos nem à sua localização.</p>
@@ -239,7 +241,7 @@
         </section>
         <section class="policy-section" id="plus" tabindex="-1">
           <h2><span>03</span>Assinatura do Fichou! Plus</h2>
-          <p>O Fichou! Plus é uma assinatura opcional de <strong>R$ 14,90 por mês</strong> ou <strong>R$ 99,90 por ano</strong>. A cobrança é feita pela Google Play (Android) ou pela App Store (iPhone). A loja processa o pagamento. O desenvolvedor não recebe número de cartão nem dados bancários. A loja pode informar ao desenvolvedor dados de vendas, de forma agregada ou por transação, conforme as regras dela.</p>
+          <p>O Fichou! Plus (Fichou PRO no app) é uma assinatura opcional de <strong>R$ 14,90 por mês</strong> ou <strong>R$ 99,90 por ano</strong>. A cobrança é feita pela Google Play (Android) ou pela App Store (iPhone). A assinatura é renovada automaticamente até você cancelar na loja. Quem fez uma compra única no passado mantém o acesso. A loja processa o pagamento. O desenvolvedor não recebe número de cartão nem dados bancários. A loja pode informar ao desenvolvedor dados de vendas, de forma agregada ou por transação, conforme as regras dela.</p>
           <p>Para verificar o acesso ao Plus, o app guarda o recibo da loja e confere a assinatura digital desse recibo no próprio aparelho. Não há servidor do Fichou! envolvido. Para recuperar o acesso em outro aparelho, use a opção de restaurar compra na tela do Plus com a mesma conta da loja.</p>
         </section>
         <section class="policy-section" id="saude" tabindex="-1">
@@ -273,13 +275,16 @@
         </section>
         <section class="policy-section" id="backup" tabindex="-1">
           <h2><span>08</span>Backup, exportação e importação</h2>
-          <p>Você pode exportar um arquivo de backup com perfil, fichas e histórico, inclusive a foto. Ele é salvo onde você escolher. Se enviar o arquivo a um serviço de nuvem ou a outra pessoa, passam a valer as regras de quem o recebe. O mesmo arquivo restaura o app no Android e no iPhone.</p>
+          <p>Você pode exportar um arquivo de backup com perfil, fichas, histórico, medidas, anotações e alunos, inclusive a foto. Ele é salvo onde você escolher. Se enviar o arquivo a um serviço de nuvem ou a outra pessoa, passam a valer as regras de quem o recebe. O mesmo arquivo restaura o app no Android e no iPhone.</p>
           <p>O sistema do seu aparelho (Android, conta Google, fabricante ou iCloud) também pode incluir os dados do app em cópias automáticas. Isso é controlado por você nas configurações do aparelho, não pelo desenvolvedor. O estado do Plus fica fora dessas cópias e é conferido novamente com a loja.</p>
           <p>Quando outro app envia um treino, PDF, foto ou planilha ao Fichou!, o conteúdo só é lido depois que você confirma.</p>
         </section>
         <section class="policy-section" id="compartilhamento" tabindex="-1">
           <h2><span>09</span>Compartilhamento e venda</h2>
-          <p>O desenvolvedor não recebe os seus dados de treino e, por isso, não os compartilha nem os vende. Dados de diagnóstico do ML Kit podem ir ao Google (seção 2), termos de busca vão aos serviços externos quando você abre um link (seção 7) e cópias de backup seguem o destino que você escolher.</p>
+          <p>O desenvolvedor não recebe os seus dados de treino e, por isso, não os compartilha nem os vende. Dados de diagnóstico do ML Kit podem ir ao Google (seção 2), termos de busca vão aos serviços externos quando você abre um link (seção 7) e cópias de backup, links de fichas e imagens de treino seguem o destino que você escolher.</p>
+          <p id="fichas-por-link"><strong>Fichas por link.</strong> Quando você compartilha uma ficha por link, o conteúdo dela (título, exercícios, séries, repetições, descanso, orientações e, no modo professor, o seu nome) vai dentro do próprio endereço, depois do sinal "#". O navegador não envia essa parte ao site, então o Fichou! não recebe nem guarda a ficha. Suas cargas, anotações, medidas e histórico não entram no link. Quem tiver o link consegue ver a ficha.</p>
+          <p><strong>Imagem do treino.</strong> A imagem é criada no aparelho e só sai dele quando você escolhe um app para enviá-la. Você pode esconder as cargas antes de compartilhar.</p>
+          <p><strong>Modo professor.</strong> Os dados dos alunos ficam no seu aparelho. Cadastre só o necessário e evite dados de saúde. Você é responsável por usar esses dados de acordo com a lei. O resumo do treino só é enviado ao professor quando o aluno decide compartilhar.</p>
         </section>
         <section class="policy-section" id="seguranca" tabindex="-1">
           <h2><span>10</span>Segurança, retenção e exclusão</h2>

@@ -1,0 +1,32 @@
+/* Página da ficha recebida por link. Mesmas fontes e cores de fichou-home.css. */
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400 1000;font-display:swap;src:url("/assets/dmsans.woff2") format("woff2")}
+@font-face{font-family:Anton;font-style:normal;font-weight:400;font-display:swap;src:url("/assets/anton.woff2") format("woff2")}
+*{box-sizing:border-box}
+html{color-scheme:light;background:#faf8f1;-webkit-text-size-adjust:100%}
+body{margin:0;font:500 16px/1.55 "DM Sans",Arial,sans-serif;color:#0c193c;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:3px solid #1382c2;outline-offset:4px}
+.wrap{width:min(100% - 40px,720px);margin-inline:auto}
+.top{border-bottom:1px solid #101e3e1f}
+.logo{display:inline-flex;align-items:center;gap:.29em;padding-block:18px;font-size:32px;font-weight:1000;letter-spacing:-.074em;line-height:1;text-decoration:none}
+.logo img{width:1.23em;height:1.23em;border-radius:22%}
+.logo span{transform:skew(-10deg)}
+.logo b{font-weight:inherit;color:#ff641d}
+.ficha{padding-block:36px 64px}
+.kicker-ficha{margin:0;font-size:13px;font-weight:820;letter-spacing:.09em;line-height:1.3;text-transform:uppercase;color:#b83e06;overflow-wrap:anywhere}
+.ficha h1{margin:12px 0 10px;font:400 clamp(42px,11vw,68px)/1.06 Anton,Impact,"Arial Narrow",sans-serif;letter-spacing:-.018em;text-transform:uppercase;overflow-wrap:anywhere}
+.ficha .sub{margin:0 0 24px;font-size:18px;color:#444d61}
+.ficha .botao{display:inline-flex;justify-content:center;padding:18px 30px;border-radius:100px;background:#ff641d;color:#0b1735;font-size:17px;font-weight:800;letter-spacing:-.025em;line-height:1.2;text-decoration:none}
+.aviso{color:#444d61;font-size:15px}
+.aviso a{color:#b83e06;font-weight:700}
+.ficha .dia{margin-top:18px;padding:22px;border:1px solid #d9d9d4;border-radius:16px;background:#fff}
+.ficha .dia h2{margin:0 0 8px;font:400 27px/1.15 Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;overflow-wrap:anywhere}
+.ficha ol{margin:0;padding-left:1.5em}
+.ficha li{padding:12px 0 12px 4px;border-top:1px solid #d9d9d4;font-weight:740;overflow-wrap:anywhere}
+.ficha li::marker{color:#b83e06}
+.ficha li:first-child{border-top:0}
+.ficha li:last-child{padding-bottom:0}
+.ficha li span{display:block;color:#444d61;font-size:15px;font-weight:500}
+.ficha li em{display:block;color:#b83e06;font-size:14px;font-style:normal;font-weight:700}
+[hidden]{display:none!important}
+@media(max-width:420px){.ficha .botao{display:flex}}
