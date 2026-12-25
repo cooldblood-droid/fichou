@@ -8,6 +8,8 @@
 - [Como funciona](https://appfichou.com/#como-funciona): importação por foto, PDF, planilha ou texto. Registro de cargas, repetições e descanso.
 - [Uso offline](https://appfichou.com/#treino-offline): é possível treinar e ver o histórico sem conexão. Não exige cadastro.
 - [Fichou! Plus](https://appfichou.com/#fichou-plus): assinatura opcional no Brasil de R$ 14,90 por mês ou R$ 99,90 por ano. Importação, treino e histórico são gratuitos.
+- [Fichas por link](https://appfichou.com/#ficha-por-link): a ficha vai dentro do link, sem servidor, e abre no app ou no navegador.
+- [Modo professor](https://appfichou.com/#modo-professor): cadastro de alunos e envio de fichas, em teste aberto e gratuito.
 
 ## Ajuda e privacidade
 
