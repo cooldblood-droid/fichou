@@ -76,7 +76,11 @@
     ["Relatórios","Compare o período atual com o anterior e veja quantos dias treinou, o volume e o tempo total.","Resumo mensal com números e calendário de treinos",true],
     ["Evolução de carga","Veja os recordes e acompanhe a maior carga de cada sessão para um exercício específico.","Gráfico de agachamento livre de 62,5 kg a 80 kg em oito sessões",true],
     ["Histórico","Consulte os treinos anteriores, o volume das últimas semanas e suas maiores cargas.","Histórico de treinos com gráfico semanal e maiores cargas"],
-    ["Guia de exercícios","Abra as instruções de cada exercício, mesmo sem internet na academia.","Biblioteca aberta no guia de supino reto com barra"]
+    ["Guia de exercícios","Abra as instruções de cada exercício, mesmo sem internet na academia.","Biblioteca aberta no guia de supino reto com barra"],
+    ["Meta da semana","Defina quantos dias quer treinar e acompanhe sua sequência.","Meta de quatro treinos cumprida"],
+    ["Novo recorde","O aviso aparece ao registrar a série.","Recorde no supino reto"],
+    ["Compartilhar treino","Escolha o formato e se quer exibir as cargas.","Prévia do resumo para Stories"],
+    ["Modo professor","Monte e envie fichas por link. O acesso é gratuito durante o teste e será pago depois.","Lista de alunos fictícios"]
   ]
   const sources=all("#captures img").map(img=>img.dataset.src)
   const photo=$("#step-photo")
@@ -120,7 +124,7 @@
     gallery.classList.toggle("zoomed",active)
     zoom.setAttribute("aria-pressed",String(active))
     zoom.setAttribute("aria-label",active?"Reduzir captura":"Ampliar captura")
-    $(".caption-end",gallery).textContent="Capturas do Android com dados de exemplo. Toque na imagem para "+(active?"reduzir.":"ampliar.")
+    $(".caption-end",gallery).textContent="Telas do app com dados de exemplo. Toque na imagem para "+(active?"reduzir.":"ampliar.")
     gallery.scrollTop=0
   }
   zoom.addEventListener("click",()=>setZoom(!gallery.classList.contains("zoomed")))
@@ -131,10 +135,10 @@
     const [title,copy,alt,plus]=shots[i]
     $("#full-screen").src=sources[i]
     $("#full-screen").alt=alt
-    $("#gallery-tag").textContent=sequence===tour?"Como funciona":plus?"Fichou! Plus":"Fichou! · Grátis"
+    $("#gallery-tag").textContent=sequence===tour?"Como funciona":i===10?"Teste aberto · grátis":plus?"Fichou PRO":"Fichou! · Grátis"
     $("#gallery-title").textContent=title
     $("#caption").textContent=copy
-    $("#counter").textContent="0"+(current+1)+" / 0"+sequence.length
+    $("#counter").textContent=String(current+1).padStart(2,"0")+" / "+String(sequence.length).padStart(2,"0")
   }
   all("[data-gallery],[data-tour]").forEach(el=>el.addEventListener("click",()=>{
     sequence=el.hasAttribute("data-tour")?tour:allShots
