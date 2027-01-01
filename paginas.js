@@ -64,7 +64,7 @@
   const headings=many(".policy-section")
   const links=many("#policy-links a")
   function updateIndex(){
-    if (!toc || one("#privacidade").hidden)return
+    if (!toc || one("#privacidade")?.hidden)return
     let index=0
     const at=Math.min(innerHeight*.32,200)
     headings.forEach((el,i)=>{if(el.getBoundingClientRect().top<=at)index=i})
@@ -90,7 +90,7 @@
     toc.addEventListener("click",e=>{if(compact.matches && e.target.closest("a"))showIndex(false)})
     let frame
     window.addEventListener("scroll",()=>{
-      if(frame||one("#privacidade").hidden)return
+      if(frame||one("#privacidade")?.hidden)return
       frame=requestAnimationFrame(()=>{frame=0;updateIndex()})
     },{passive:true})
     updateIndex()

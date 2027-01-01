@@ -18,3 +18,4 @@
 - [Usar um treino recebido no WhatsApp](https://appfichou.com/suporte.html#treino-whatsapp)
 - [Fazer backup e mudar de celular](https://appfichou.com/suporte.html#transferir-treinos)
 - [Política de privacidade](https://appfichou.com/privacidade.html): armazenamento local, permissões, diagnóstico, backup e exclusão de dados.
+- [Termos de uso](https://appfichou.com/termos.html): o que é grátis, assinatura do Fichou PRO, cancelamento, reembolso e cuidados com a saúde.
